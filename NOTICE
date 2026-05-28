@@ -1,0 +1,14 @@
+Anima Reference Img2Img for Forge Classic Neo
+
+This extension includes derivative logic adapted from ComfyUI-Cosmos-Reference:
+https://github.com/Mirumo0u0/ComfyUI-Cosmos-Reference
+
+ComfyUI-Cosmos-Reference is licensed under the Apache License, Version 2.0.
+The original project copyright belongs to its respective author(s).
+
+Changes made for this extension:
+- Ported the ComfyUI node concept to an AUTOMATIC1111/Forge script extension.
+- Added an img2img UI panel for uploading a reference image.
+- Added PIL image preprocessing and Forge VAE latent encoding.
+- Added temporary Forge `model_function_wrapper` installation and restoration.
+
